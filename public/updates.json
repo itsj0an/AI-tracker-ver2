@@ -2,7 +2,7 @@
   {
     "标题": "Research",
     "发布方": "OpenAI",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "产品发布",
     "来源": "OpenAI News",
@@ -16,9 +16,25 @@
     "链接": "https://openai.com/news/research/"
   },
   {
+    "标题": "Safety and Alignment",
+    "发布方": "OpenAI",
+    "日期": "2026-12-03",
+    "地区": "海外",
+    "类型": "产品发布",
+    "来源": "OpenAI News",
+    "来源类型": "官方",
+    "一句话摘要": "OpenAI 发布新的产品、功能或公司动态。",
+    "标签": [
+      "OpenAI",
+      "产品动态"
+    ],
+    "追踪价值总结": "可用于持续追踪头部 AI 公司在产品发布、功能更新与商业推进上的最新变化。",
+    "链接": "https://openai.com/news/safety-alignment/"
+  },
+  {
     "标题": "Engineering",
     "发布方": "OpenAI",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "产品发布",
     "来源": "OpenAI News",
@@ -34,7 +50,7 @@
   {
     "标题": "Security",
     "发布方": "OpenAI",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "产品发布",
     "来源": "OpenAI News",
@@ -50,7 +66,7 @@
   {
     "标题": "Intelligence Age",
     "发布方": "OpenAI",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "产品发布",
     "来源": "OpenAI News",
@@ -66,7 +82,7 @@
   {
     "标题": "Global Affairs",
     "发布方": "OpenAI",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "产品发布",
     "来源": "OpenAI News",
@@ -82,7 +98,7 @@
   {
     "标题": "AI Adoption",
     "发布方": "OpenAI",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "产品发布",
     "来源": "OpenAI News",
@@ -98,7 +114,7 @@
   {
     "标题": "Applied AI",
     "发布方": "OpenAI",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "产品发布",
     "来源": "OpenAI News",
@@ -114,7 +130,7 @@
   {
     "标题": "Announcements",
     "发布方": "Anthropic",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Anthropic Newsroom",
@@ -130,7 +146,7 @@
   {
     "标题": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
     "发布方": "Anthropic",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Anthropic Newsroom",
@@ -146,7 +162,7 @@
   {
     "标题": "Features",
     "发布方": "Anthropic",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Anthropic Newsroom",
@@ -160,9 +176,41 @@
     "链接": "https://www.anthropic.com/news/features"
   },
   {
+    "标题": "Joint statement on transition to post-quantum cryptography",
+    "发布方": "Anthropic",
+    "日期": "2026-12-03",
+    "地区": "海外",
+    "类型": "模型升级",
+    "来源": "Anthropic Newsroom",
+    "来源类型": "官方",
+    "一句话摘要": "Anthropic 发布 Claude 相关产品、合作或基础设施动态。",
+    "标签": [
+      "Anthropic",
+      "Claude"
+    ],
+    "追踪价值总结": "适合追踪 Claude 体系在产品能力、企业合作与算力布局上的最新方向。",
+    "链接": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+  },
+  {
+    "标题": "Security",
+    "发布方": "Anthropic",
+    "日期": "2026-12-03",
+    "地区": "海外",
+    "类型": "模型升级",
+    "来源": "Anthropic Newsroom",
+    "来源类型": "官方",
+    "一句话摘要": "Anthropic 发布 Claude 相关产品、合作或基础设施动态。",
+    "标签": [
+      "Anthropic",
+      "Claude"
+    ],
+    "追踪价值总结": "适合追踪 Claude 体系在产品能力、企业合作与算力布局上的最新方向。",
+    "链接": "https://www.anthropic.com/news/security"
+  },
+  {
     "标题": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
     "发布方": "Anthropic",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Anthropic Newsroom",
@@ -178,7 +226,7 @@
   {
     "标题": "Anthropic prices initial public offering",
     "发布方": "Anthropic",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Anthropic Newsroom",
@@ -194,7 +242,7 @@
   {
     "标题": "Anthropic launches roadshow for proposed initial public offering",
     "发布方": "Anthropic",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Anthropic Newsroom",
@@ -210,7 +258,7 @@
   {
     "标题": "AI for Science expands to foundations and research institutions",
     "发布方": "Anthropic",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Anthropic Newsroom",
@@ -226,7 +274,7 @@
   {
     "标题": "Expanding our partnership with GSA to bring Claude to all levels of government",
     "发布方": "Anthropic",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Anthropic Newsroom",
@@ -243,7 +291,7 @@
   {
     "标题": "Partnerships",
     "发布方": "Anthropic",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Anthropic Newsroom",
@@ -260,7 +308,7 @@
   {
     "标题": "Donating Agent Skills to the Agentic AI Foundation",
     "发布方": "Anthropic",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "Agent",
     "来源": "Anthropic Newsroom",
@@ -274,41 +322,59 @@
     "链接": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
   },
   {
-    "标题": "Open call for guest investigators in the life sciences",
-    "发布方": "Anthropic",
-    "日期": "2026-12-02",
+    "标题": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+    "发布方": "Google",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
-    "来源": "Anthropic Newsroom",
+    "来源": "Google Blog",
     "来源类型": "官方",
-    "一句话摘要": "Anthropic 发布 Claude 相关产品、合作或基础设施动态。",
+    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
     "标签": [
-      "Anthropic",
-      "Claude"
+      "Google",
+      "AI",
+      "Gemini"
     ],
-    "追踪价值总结": "适合追踪 Claude 体系在产品能力、企业合作与算力布局上的最新方向。",
-    "链接": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences"
+    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
+    "链接": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
   },
   {
-    "标题": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-    "发布方": "Anthropic",
-    "日期": "2026-12-02",
+    "标题": "See what 14 builders are making with Gemini 4 models",
+    "发布方": "Google",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
-    "来源": "Anthropic Newsroom",
+    "来源": "Google Blog",
     "来源类型": "官方",
-    "一句话摘要": "Anthropic 发布 Claude 相关产品、合作或基础设施动态。",
+    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
     "标签": [
-      "Anthropic",
-      "Claude"
+      "Google",
+      "AI",
+      "Gemini"
     ],
-    "追踪价值总结": "适合追踪 Claude 体系在产品能力、企业合作与算力布局上的最新方向。",
-    "链接": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust"
+    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
+    "链接": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"
+  },
+  {
+    "标题": "6 tips to stay safe online and spot modern advertising scams",
+    "发布方": "Google",
+    "日期": "2026-12-03",
+    "地区": "海外",
+    "类型": "模型升级",
+    "来源": "Google Blog",
+    "来源类型": "官方",
+    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
+    "标签": [
+      "Google",
+      "AI"
+    ],
+    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
+    "链接": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/"
   },
   {
     "标题": "December Android Drop: Share moments with tap to share, video maker, and more",
     "发布方": "Google",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Google Blog",
@@ -324,7 +390,7 @@
   {
     "标题": "Ask Family Link makes managing parental controls easier",
     "发布方": "Google",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Google Blog",
@@ -340,7 +406,7 @@
   {
     "标题": "Look back at your year with YouTube Recap",
     "发布方": "Google",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Google Blog",
@@ -356,7 +422,7 @@
   {
     "标题": "YouTube’s 2026 end-of-year lists are here",
     "发布方": "Google",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Google Blog",
@@ -372,7 +438,7 @@
   {
     "标题": "4 artists debut works from our first Dataland residency",
     "发布方": "Google",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Google Blog",
@@ -388,7 +454,7 @@
   {
     "标题": "What this year’s Black Friday trends say about how people shop",
     "发布方": "Google",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Google Blog",
@@ -404,7 +470,7 @@
   {
     "标题": "How agents are reshaping software engineering",
     "发布方": "Google",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "Agent",
     "来源": "Google Blog",
@@ -421,7 +487,7 @@
   {
     "标题": "We're rolling out a new model training control for Search Services History.",
     "发布方": "Google",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Google Blog",
@@ -437,7 +503,7 @@
   {
     "标题": "15 years of investing in Colombia’s talent and future",
     "发布方": "Google",
-    "日期": "2026-12-02",
+    "日期": "2026-12-03",
     "地区": "海外",
     "类型": "模型升级",
     "来源": "Google Blog",
@@ -449,55 +515,5 @@
     ],
     "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
     "链接": "https://blog.google/company-news/outreach-and-initiatives/google-org/15-years-investing-colombia-talent-future/"
-  },
-  {
-    "标题": "How Gemini is changing the game for Golden State's organization and fans.",
-    "发布方": "Google",
-    "日期": "2026-12-02",
-    "地区": "海外",
-    "类型": "模型升级",
-    "来源": "Google Blog",
-    "来源类型": "官方",
-    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
-    "标签": [
-      "Google",
-      "AI",
-      "Gemini"
-    ],
-    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
-    "链接": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
-  },
-  {
-    "标题": "See what 5 builders are making with Gemini 4 Neon",
-    "发布方": "Google",
-    "日期": "2026-12-02",
-    "地区": "海外",
-    "类型": "模型升级",
-    "来源": "Google Blog",
-    "来源类型": "官方",
-    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
-    "标签": [
-      "Google",
-      "AI",
-      "Gemini"
-    ],
-    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
-    "链接": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/"
-  },
-  {
-    "标题": "We’re expanding our London home in King's Cross.",
-    "发布方": "Google",
-    "日期": "2026-12-02",
-    "地区": "海外",
-    "类型": "模型升级",
-    "来源": "Google Blog",
-    "来源类型": "官方",
-    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
-    "标签": [
-      "Google",
-      "AI"
-    ],
-    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
-    "链接": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/expanding-london-home-kings-cross/"
   }
 ]

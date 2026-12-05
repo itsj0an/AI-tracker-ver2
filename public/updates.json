@@ -176,6 +176,22 @@
     "链接": "https://www.anthropic.com/news/features"
   },
   {
+    "标题": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "发布方": "Anthropic",
+    "日期": "2026-12-05",
+    "地区": "海外",
+    "类型": "模型升级",
+    "来源": "Anthropic Newsroom",
+    "来源类型": "官方",
+    "一句话摘要": "Anthropic 发布 Claude 相关产品、合作或基础设施动态。",
+    "标签": [
+      "Anthropic",
+      "Claude"
+    ],
+    "追踪价值总结": "适合追踪 Claude 体系在产品能力、企业合作与算力布局上的最新方向。",
+    "链接": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
     "标题": "Joint statement on transition to post-quantum cryptography",
     "发布方": "Anthropic",
     "日期": "2026-12-05",
@@ -304,22 +320,6 @@
     ],
     "追踪价值总结": "适合追踪 Claude 体系在产品能力、企业合作与算力布局上的最新方向。",
     "链接": "https://www.anthropic.com/news/partnerships"
-  },
-  {
-    "标题": "Donating Agent Skills to the Agentic AI Foundation",
-    "发布方": "Anthropic",
-    "日期": "2026-12-05",
-    "地区": "海外",
-    "类型": "Agent",
-    "来源": "Anthropic Newsroom",
-    "来源类型": "官方",
-    "一句话摘要": "Anthropic 发布 Claude 相关产品、合作或基础设施动态。",
-    "标签": [
-      "Anthropic",
-      "Claude"
-    ],
-    "追踪价值总结": "适合追踪 Claude 体系在产品能力、企业合作与算力布局上的最新方向。",
-    "链接": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
   },
   {
     "标题": "Try Pillowfort, an experimental game creation tool built with game creators",

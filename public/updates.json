@@ -320,6 +320,23 @@
     "链接": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
   },
   {
+    "标题": "Introducing Gemini Helium",
+    "发布方": "Google",
+    "日期": "2026-12-18",
+    "地区": "海外",
+    "类型": "模型升级",
+    "来源": "Google Blog",
+    "来源类型": "官方",
+    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
+    "标签": [
+      "Google",
+      "AI",
+      "Gemini"
+    ],
+    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
+    "链接": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
     "标题": "Here’s how we help cities time traffic lights to cut emissions.",
     "发布方": "Google",
     "日期": "2026-12-18",
@@ -433,22 +450,6 @@
     "链接": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/"
   },
   {
-    "标题": "Generate more AI videos in Google Vids through January 31",
-    "发布方": "Google",
-    "日期": "2026-12-18",
-    "地区": "海外",
-    "类型": "模型升级",
-    "来源": "Google Blog",
-    "来源类型": "官方",
-    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
-    "标签": [
-      "Google",
-      "AI"
-    ],
-    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
-    "链接": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
-  },
-  {
     "标题": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
     "发布方": "Google",
     "日期": "2026-12-18",
@@ -464,6 +465,22 @@
     ],
     "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
     "链接": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
+  },
+  {
+    "标题": "Generate more AI videos in Google Vids through January 31",
+    "发布方": "Google",
+    "日期": "2026-12-18",
+    "地区": "海外",
+    "类型": "模型升级",
+    "来源": "Google Blog",
+    "来源类型": "官方",
+    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
+    "标签": [
+      "Google",
+      "AI"
+    ],
+    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
+    "链接": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
   },
   {
     "标题": "Providing schools and parents controls for AI products",
@@ -497,22 +514,5 @@
     ],
     "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
     "链接": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-  },
-  {
-    "标题": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
-    "发布方": "Google",
-    "日期": "2026-12-18",
-    "地区": "海外",
-    "类型": "模型升级",
-    "来源": "Google Blog",
-    "来源类型": "官方",
-    "一句话摘要": "Google 发布与 AI、Gemini 或相关产品能力有关的官方动态。",
-    "标签": [
-      "Google",
-      "AI",
-      "Gemini"
-    ],
-    "追踪价值总结": "适合持续观察 Google 在 AI 产品整合、平台能力与生态推进上的方向变化。",
-    "链接": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/"
   }
 ]
